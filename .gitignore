@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+reports/screenshots/
+*.log
+locust_stats/
+.DS_Store
+.idea/
+*.egg-info/
+dist/
+build/
